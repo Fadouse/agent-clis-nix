@@ -12,18 +12,18 @@
 
 buildNpmPackage (finalAttrs: {
   pname = "pi-coding-agent";
-  version = "1.9.0";
+  version = "1.9.1";
 
   # Official npm releases carry the built JavaScript, including hydrated model
   # data that is unavailable when building the tag source offline.
   src = fetchurl {
     url = "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-${finalAttrs.version}.tgz";
-    hash = "sha256-HnPYPov2mIeJOjvq/A5frPLyVHcvlxzTTqh2exkva90=";
+    hash = "sha256-NfjcybmzPN3jQR+izoBoqZFCF6NEWl+7M9gl5o5POqQ=";
   };
   sourceRoot = "package";
 
   nodejs = nodejs_24;
-  npmDepsHash = "sha256-MqlgXNOVA46Kx25zo44wMKMhson49i8rf6d7kC2HoeU=";
+  npmDepsHash = "sha256-7i5SOpIE+0idNeak9rGfGhT9aoz9GHXcSSvUpMUBy5k=";
   npmRebuildFlags = [ "--ignore-scripts" ];
   dontNpmBuild = true;
 
