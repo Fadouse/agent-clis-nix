@@ -8,7 +8,7 @@
 }:
 
 let
-  version = "26.1209.41427";
+  version = "26.1212.41730";
 
   # Preserve OpenAI's upstream ELF layout and provide its Debian runtime in an
   # FHS environment, rather than patching the bundled Electron and Codex ELFs.
@@ -18,7 +18,7 @@ let
 
     src = fetchurl {
       url = "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_${version}_amd64.deb";
-      hash = "sha256-9bFkk/bZ5cVVPviJazPfDib4EBFiZgt1mCgL5cn4KVA=";
+      hash = "sha256-QXyMc+0vLkYsmWnX3OsRSRlEWYISq0+wLgW78LmiZjA=";
     };
 
     nativeBuildInputs = [ dpkg ];
