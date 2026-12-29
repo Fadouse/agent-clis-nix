@@ -9,8 +9,8 @@
 }:
 
 let
-  version = "1.15.1";
-  revision = "09441e5c0e28313d0bb280cd4c7a2658e9d1916b";
+  version = "1.16.0";
+  revision = "8b9b7c38bb27eb38f9da586a5eadc449e23b2b12";
 
   # Keep the official Electron runtime and native modules together, unpatched.
   payload = stdenvNoCC.mkDerivation {
@@ -19,7 +19,7 @@ let
 
     src = fetchurl {
       url = "https://downloads.cursor.com/grokbot/stable/${revision}/linux/x64/grok-bot_${version}_amd64.deb";
-      hash = "sha256-tFzBNfhmYqe9VpAhNe1MFbMYOkgiaL0jUkzhJYYJ90A=";
+      hash = "sha256-KjbNfGjcUlijvzbatfbtjYeLWa17YMVEDLX8+arjwVw=";
     };
 
     nativeBuildInputs = [ dpkg ];
